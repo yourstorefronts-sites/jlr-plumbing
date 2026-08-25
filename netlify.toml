@@ -1,0 +1,8 @@
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
+[template.environment]
+  NEXT_PUBLIC_SUPABASE_URL = "Your Supabase Project URL — shown under the project name on your project home page"
+  NEXT_PUBLIC_SUPABASE_ANON_KEY = "Supabase → Project Settings → API Keys → Legacy tab → anon key"
+  SUPABASE_SERVICE_ROLE_KEY = "Supabase → Project Settings → API Keys → Legacy tab → service_role key (keep secret)"
+  OWNER_EMAIL = "The email you log in with — the address you're signed into Supabase with"
